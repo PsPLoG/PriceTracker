@@ -1,232 +1,27 @@
 {
   "promotion": {
-    "name": "블랙프라이데이 (Black Friday)",
-    "start_date": "2026-11-19",
-    "end_date": "2026-12-03",
+    "name": "알리익스프레스 연말 감사대전",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-13",
     "start_time": "00:00",
     "end_time": "23:59",
     "timezone": "Asia/Seoul"
   },
   "discount_codes": [
     {
-      "code": "KLBB03",
-      "min_price": 21,
-      "discount": 3,
-      "note": "일부상품 적용 불가"
+      "code": "GONG04",
+      "min_price": 34,
+      "discount": 4,
+      "note": "일부 상품 제외 · 적용 및 소진 여부는 결제창에서 확인"
     },
     {
-      "code": "KLBB08",
-      "min_price": 58,
-      "discount": 8,
-      "note": "일부상품 적용 불가"
-    },
-    {
-      "code": "KLBB13",
-      "min_price": 98,
-      "discount": 13,
-      "note": "일부상품 적용 불가"
-    },
-    {
-      "code": "KLBB19",
-      "min_price": 149,
-      "discount": 19,
-      "note": "일부상품 적용 불가"
-    },
-    {
-      "code": "KLBB26",
-      "min_price": 222,
-      "discount": 26,
-      "note": "일부상품 적용 불가"
-    },
-    {
-      "code": "KLBB45",
-      "min_price": 375,
-      "discount": 45,
-      "note": "일부상품 적용 불가"
+      "code": "GONG41",
+      "min_price": 374,
+      "discount": 41,
+      "note": "일부 상품 제외 · 적용 및 소진 여부는 결제창에서 확인"
     }
   ],
-  "card_discounts": [
-    {
-      "card_name": "카카오페이",
-      "min_price": 74.683,
-      "discount": 5.975,
-      "currency": "KRW",
-      "min_price_krw": 100000,
-      "discount_krw": 8000,
-      "scope": "all",
-      "note": "전상품 적용 가능 · ₩100,000 이상 구매 시 ₩8,000 즉시 할인"
-    },
-    {
-      "card_name": "토스페이",
-      "min_price": 74.683,
-      "discount": 5.975,
-      "currency": "KRW",
-      "min_price_krw": 100000,
-      "discount_krw": 8000,
-      "scope": "all",
-      "note": "전상품 적용 가능 · ₩100,000 이상 구매 시 ₩8,000 즉시 할인"
-    },
-    {
-      "card_name": "카카오페이",
-      "min_price": 119.493,
-      "discount": 9.709,
-      "currency": "KRW",
-      "min_price_krw": 160000,
-      "discount_krw": 13000,
-      "scope": "all",
-      "note": "전상품 적용 가능 · ₩160,000 이상 구매 시 ₩13,000 즉시 할인"
-    },
-    {
-      "card_name": "네이버페이",
-      "min_price": 119.493,
-      "discount": 9.709,
-      "currency": "KRW",
-      "min_price_krw": 160000,
-      "discount_krw": 13000,
-      "scope": "all",
-      "note": "전상품 적용 가능 · ₩160,000 이상 구매 시 ₩13,000 즉시 할인"
-    },
-    {
-      "card_name": "토스페이",
-      "min_price": 119.493,
-      "discount": 9.709,
-      "currency": "KRW",
-      "min_price_krw": 160000,
-      "discount_krw": 13000,
-      "scope": "all",
-      "note": "전상품 적용 가능 · ₩160,000 이상 구매 시 ₩13,000 즉시 할인"
-    },
-    {
-      "card_name": "네이버페이",
-      "min_price": 74.683,
-      "discount": 5.228,
-      "currency": "KRW",
-      "min_price_krw": 100000,
-      "discount_krw": 7000,
-      "scope": "all",
-      "note": "전상품 적용 가능 · ₩100,000 이상 구매 시 ₩7,000 즉시 할인"
-    },
-    {
-      "card_name": "KB국민카드 VISA",
-      "min_price": 150,
-      "discount": 22,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "롯데카드 VISA",
-      "min_price": 100,
-      "discount": 30,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "우리카드 VISA",
-      "min_price": 100,
-      "discount": 20,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "UnionPay",
-      "min_price": 100,
-      "discount": 16,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "NH농협카드",
-      "min_price": 100,
-      "discount": 16,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "KB국민카드 Mastercard",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "신한카드 Mastercard",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "삼성카드 Mastercard",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "하나카드 Mastercard",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "IBK기업은행 Mastercard",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "롯데카드 Mastercard",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "삼성카드 VISA",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "하나카드 VISA",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "네이버페이 Moneycard",
-      "min_price": 100,
-      "discount": 15,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    },
-    {
-      "card_name": "우리카드 Mastercard",
-      "min_price": 60,
-      "discount": 9,
-      "currency": "USD",
-      "scope": "overseas",
-      "note": "해외직구 상품 전용 · 적용 상품 및 조건은 결제 시 확인"
-    }
-  ],
+  "card_discounts": [],
   "exchange_rate": {
     "usd_krw": 1339,
     "as_of": "2026-10-30",
