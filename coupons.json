@@ -1,24 +1,36 @@
 {
   "promotion": {
-    "name": "알리익스프레스 연말 감사대전",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-13",
+    "name": "알리익스프레스 복슬복슬 새해특가",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-07",
     "start_time": "00:00",
     "end_time": "23:59",
     "timezone": "Asia/Seoul"
   },
   "discount_codes": [
     {
-      "code": "GONG04",
+      "code": "KBTY04",
       "min_price": 34,
       "discount": 4,
-      "note": "일부 상품 제외 · 적용 및 소진 여부는 결제창에서 확인"
+      "note": "클리앙 전용 · 일부 상품 제외 · 적용 및 소진 여부는 결제창에서 확인"
     },
     {
-      "code": "GONG41",
-      "min_price": 374,
-      "discount": 41,
-      "note": "일부 상품 제외 · 적용 및 소진 여부는 결제창에서 확인"
+      "code": "KBTY09",
+      "min_price": 78,
+      "discount": 9,
+      "note": "클리앙 전용 · 일부 상품 제외 · 적용 및 소진 여부는 결제창에서 확인"
+    },
+    {
+      "code": "KBTY16",
+      "min_price": 150,
+      "discount": 16,
+      "note": "클리앙 전용 · 일부 상품 제외 · 적용 및 소진 여부는 결제창에서 확인"
+    },
+    {
+      "code": "KBTY40",
+      "min_price": 375,
+      "discount": 40,
+      "note": "클리앙 전용 · 일부 상품 제외 · 적용 및 소진 여부는 결제창에서 확인"
     }
   ],
   "card_discounts": [],
